@@ -62,7 +62,7 @@ The two OpenSWMM folders added October 23, 2026, account for the entire increase
 | [`Semi_Real_Models`](Semi_Real_Models/) | 78 | 78 | 60 | 78 | 455 | 566 | Semi-realistic and real-world-style networks |
 | [`OpenSWMM_Engine_Test_Decks`](OpenSWMM_Engine_Test_Decks/) | 335 | 19 | 0 | 15 | 438 | 11 | NEW. OpenSWMM engine test inputs with their data files (`.dat`, `.h5`, `.json`, `.rxn`, others); no `.out` files yet |
 | [`Training`](Training/) | 69 | 69 | 57 | 69 | 380 | 259 | General training examples |
-| [`january5_2003_examples`](january5_2003_examples/) | 0 | 16 | 16 | 0 | 311 | 1 | Historical examples: 276 `.dat` files plus reports and outputs; no `.inp` files |
+| [`SWMM4_january`](SWMM4_january/) | 0 | 16 | 16 | 0 | 311 | 1 | Historical examples: 276 `.dat` files plus reports and outputs; no `.inp` files |
 | [`Viewer-Demo-Results`](Viewer-Demo-Results/) | 17 | 17 | 17 | 1 | 244 | 18 | Viewer demonstration models and results |
 | [`OWA_ROUTING`](OWA_ROUTING/) | 45 | 45 | 43 | 45 | 189 | 12 | Open Water Analytics routing tests |
 | [`EPA_PYSWMM_Additions`](EPA_PYSWMM_Additions/) | 40 | 40 | 40 | 3 | 139 | 212 | EPA, PySWMM, and swmm-python test models (see below) |
