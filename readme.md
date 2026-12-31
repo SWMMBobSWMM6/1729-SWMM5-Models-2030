@@ -4,6 +4,23 @@ A reference library of 4,540 EPA SWMM5 input (`.inp`) files covering hydrology, 
 
 Maintained by Robert (Bob) Dickinson.
 
+## Add a model
+
+[`models/`](models/) is a small, checked set that anybody can add to. Each model has its own folder, one question that it answers, and results that a command can check again with EPA SWMM 5.2.4. Paste this into Claude Code, Codex or any coding agent:
+
+```text
+Help me contribute to the 1729 SWMM5 models, an open library of test and teaching models.
+
+Fork https://github.com/SWMMBobSWMM6/1729-SWMM5-Models-2030, then read AGENTS.md and follow it. Clone it the way that file says, because the history is large.
+
+Ask me which one I want to do, and suggest a few ideas for each:
+1. Add a small model that shows one thing well.
+2. Bring a model over from the older folders and check it.
+3. Correct a model in models/, or add a lesson to it.
+
+Show me the results before you open a pull request.
+```
+
 ## Recent additions: EPA and PySWMM test models
 
 Added October 23, 2026: [EPA_PYSWMM_Additions](EPA_PYSWMM_Additions/), assembled by comparing EPA, PySWMM, and swmm-python test inputs against the existing corpus.
