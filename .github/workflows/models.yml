@@ -1,0 +1,26 @@
+name: Check the models
+on:
+  pull_request:
+    paths: ["models/**", "tools/**", ".github/workflows/models.yml"]
+  push:
+    branches: [master]
+    paths: ["models/**", "tools/**", ".github/workflows/models.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            models
+            tools
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - run: python tools/test_ready.py
+      - run: python tools/ready.py --check
